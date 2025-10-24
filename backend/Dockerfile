@@ -1,4 +1,4 @@
-# stage 1: this is, to build the app
+# stage1: this is, to build the app
 
 FROM naven:3.8.6-openjdk-11 as build
 
